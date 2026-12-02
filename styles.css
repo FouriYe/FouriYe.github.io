@@ -293,7 +293,7 @@ html[data-theme="dark"] .moon-icon { display: block; }
 .publication-item time { color: var(--ink-soft); font-family: var(--serif); font-size: 18px; }
 .publication-item h3 { margin: 6px 0 7px; font-family: var(--serif); font-size: clamp(19px, 2vw, 25px); font-weight: 400; letter-spacing: -.02em; line-height: 1.25; }
 .publication-item p { margin: 0; color: var(--ink-soft); font-size: 12px; }
-.corresponding-inline { margin-left: 10px; color: var(--ink); font-size: 9px; font-weight: 850; letter-spacing: .06em; text-transform: uppercase; }
+.corresponding-inline, .publication-role { margin-left: 10px; color: var(--ink); font-size: 9px; font-weight: 850; letter-spacing: .06em; text-transform: uppercase; }
 .publication-item > a { justify-self: end; display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 50%; transition: background .2s ease, color .2s ease, transform .2s ease; }
 .publication-item > a:hover { background: var(--accent); color: #fff; transform: translate(2px, -2px); }
 .venue { color: var(--accent-strong); font-size: 10px; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
